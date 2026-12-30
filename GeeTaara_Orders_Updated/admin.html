@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GEETAARA • Store management</title><link rel="stylesheet" href="admin.css"><script defer src="admin.js"></script></head>
+<body><header><a href="index.html">GEETAARA</a><small>STORE MANAGEMENT</small><button hidden id="logout">Sign out</button></header>
+<main><p role="status" id="notice"></p>
+<section id="setup">
+<small>GEETAARA · OWNER ACCESS</small>
+<h1 id="setupTitle">Connecting to your store…</h1>
+<p id="reason">The dashboard needs the GEETAARA server and JavaScript. If this message stays visible, check the setup below.</p>
+<div id="localSteps"><h2>Windows setup</h2>
+<ol><li>Extract the entire ZIP. Install Node.js 24 if needed.</li><li>Open <strong>Start-Windows.cmd</strong> in the extracted folder. Enter a private password of at least 16 characters. It stays hidden as you type.</li><li>Keep the window open. Sign in with <strong>geeta</strong> and the same password.</li></ol>
+<div class="startLinks"><a href="http://127.0.0.1:3000/admin">Open local dashboard ↗</a><a href="http://127.0.0.1:3000/">Open local shop ↗</a></div>
+<p>These links work only on the computer running the server. Orders from your live shop appear in its own dashboard.</p>
+<a hidden id="offline" href="owner/Order-Tracker.html">Open manual offline order register ↗</a></div>
+<h2>For live orders</h2><p>Visit <strong>/admin</strong> on the same domain as your shop. The Node.js service must run with persistent storage. A static website alone cannot save orders to this dashboard.</p>
+<button id="retry" type="button" hidden>Retry connection</button>
+<noscript>Enable JavaScript to sign in.</noscript></section>
+<form hidden id="login" method="post"><small>OWNER ACCESS</small><h1>Welcome back</h1><p id="mode"></p>
+<label>Username<input name="user" autocomplete="username" required></label>
+<label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+<button>Sign in →</button></form>
+<section hidden id="desk">
+<p id="scope"></p><div class="row"><h1>Store overview</h1><button id="refresh">Refresh ↻</button></div>
+<div class="metrics"><div>Order requests<strong id="count"></strong></div><div>Paid sales<strong id="paid"></strong></div><div>Revenue received<strong id="revenue"></strong></div><div>Cancelled<strong id="cancelled"></strong></div></div>
+<p>Requests include WhatsApp drafts opened at checkout. Confirm receipt in your inbox. Mark Paid only after verifying funds. Revenue excludes cancelled and refunded orders.</p>
+<details><summary>How to track an order</summary><ol>
+<li>Choose Refresh and search for the GT- order ID from the customer’s message. A request is saved before WhatsApp opens. A shopper can still abandon the draft.</li>
+<li>Match the message to the items and total. Open the order and select Confirmed when you accept it. Choose Cancelled if you close an unpaid request.</li>
+<li>Check the money reached your account before selecting Paid. This updates revenue. Changing a payment label does not move money.</li>
+<li>Add the courier and tracking ID. Select Handed to courier, Dispatched or Delivered, then choose Save changes. Share updates with the customer manually.</li>
+</ol></details><nav><button id="ordersTab">Orders</button><button id="stockTab">Stock</button><button id="socialTab">Reviews &amp; Instagram</button></nav>
+<section id="orders"><div class="row"><input id="search" type="search" placeholder="Order ID, name or phone" aria-label="Find orders"><select id="filter" aria-label="Filter by status"></select></div><div id="rows"></div></section>
+<section hidden id="social"><h2>Customer Reviews</h2>
+<p>Only publish real feedback with the customer’s permission. Leave out order numbers and private details.</p>
+<form class="row" id="reviewForm"><label>Display name<input name="author" required maxlength="50"></label><label>Stars out of 5<input name="rating" type="number" required min="1" max="5"></label><label>Customer’s words<textarea name="body" maxlength="550" required></textarea></label><label>Permission received<input name="permission" type="checkbox" required></label><button>Publish review</button></form>
+<div id="published"></div><h2>Instagram Gallery</h2><p>Choose six different pieces and optionally link your Instagram profile. This is a curated gallery.</p>
+<form class="row" id="galleryForm"><label>Instagram username without @<input name="handle" maxlength="30" pattern="[a-zA-Z0-9_.]+"></label><div id="slots"></div><button>Save gallery</button></form></section>
+<section hidden id="stock"><h2>Available stock</h2><p>In stock places a piece in the stock view. On request keeps it in the catalogue. Sold out blocks orders. Customers see updates on reload.</p>
+<details><summary>Add a saree</summary><form id="upload" class="row">
+<label>Product name<input required name="name" maxlength="70"></label><label>Colour<input required name="colour" maxlength="70"></label><label>Fabric<input required name="fabric" maxlength="70"></label><label>Price in ₹<input required name="price" type="number" min="1" max="1000000"></label><label>Blouse piece<select id="newBlouse" name="blouse"></select></label><label>Description<input name="description" maxlength="600"></label><label>Product photo<input required name="file" type="file" accept="image/jpeg,image/webp,image/png"></label><button>Publish in stock</button></form></details>
+<div id="pieces"></div></section></section>
+</main></body></html>

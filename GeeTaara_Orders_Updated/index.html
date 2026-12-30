@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action https://formsubmit.co; base-uri 'none'; object-src 'none'">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#550118">
+  <meta name="description" content="GEETAARA — timeless sarees, graceful salwar suits and chudidar collections. Heritage, with a modern soul.">
+  <title>GEETAARA | Every Drape, A Story</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/cormorant-garamond.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="siteLoader" class="site-loader" aria-hidden="true"><div class="site-loader__inner"><div class="wordmark"><img src="assets/wordmark.png" alt=""></div><span>AN EDITION OF ELEGANCE</span><div class="site-loader__line"></div></div></div>
+  <div class="cursor-halo" id="cursorHalo" aria-hidden="true"></div>
+  <div class="announcement" aria-label="Shipping information"><span class="announcement__star">✳</span> FREE SHIPPING PAN INDIA <span class="announcement__divider">|</span> INTERNATIONAL SHIPPING COMING SOON <span class="announcement__star">✳</span></div>
+  <header class="header" id="header">
+    <a href="#home" class="brand" aria-label="GEETAARA home"><div class="wordmark"><img src="assets/wordmark.png" alt="GEETAARA"></div></a>
+    <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+      <a href="#home" class="nav__link active">Home</a><a href="#collections" class="nav__link">Collections</a><a href="#shop" data-filter-link="saree" class="nav__link">Sarees</a><a href="#shop" data-filter-link="suit" class="nav__link">Salwar & Chudidar</a><a href="#story" class="nav__link">Our Story</a>
+    </nav>
+    <div class="header__actions">
+      <button class="icon-btn" id="searchButton" aria-label="Search collections" title="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="icon-btn" id="favoritesButton" aria-label="Show saved favourites" title="Favourites"><svg viewBox="0 0 24 24"><path d="M20.4 5.6c-1.7-1.7-4.4-1.7-6.1 0L12 7.9 9.7 5.6c-1.7-1.7-4.4-1.7-6.1 0s-1.7 4.4 0 6.1L12 20l8.4-8.3c1.7-1.7 1.7-4.4 0-6.1Z"/></svg><span class="icon-btn__count" id="favoritesCount" hidden>0</span></button>
+      <button class="icon-btn" id="bagButton" aria-label="Open shopping bag" title="Shopping bag"><svg viewBox="0 0 24 24"><path d="M4.5 8h15l1.3 12H3.2L4.5 8Z"/><path d="M8.4 9V6a3.6 3.6 0 0 1 7.2 0v3"/></svg><span class="icon-btn__count" id="bagCount">0</span></button>
+      <button class="icon-btn menu-toggle" aria-controls="primaryNav" id="menuButton" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-label="GEETAARA newest collection">
+      <canvas id="heroParticles" class="hero__particles" aria-hidden="true"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__halo" aria-hidden="true"><span></span><span></span></div>
+      <div class="hero__image-stage" id="heroStage">
+        <div class="hero__model hero__model--geeta is-active"><img src="assets/cinema-inspired-look.webp" alt="Emerald velvet and gold embroidered outfit, cinematic style inspiration" fetchpriority="high"></div>
+        <div class="hero__model hero__model--geeta"><img fetchpriority="low" decoding="async" src="assets/geeta-hero-rose.webp" alt="Geeta wearing a pink and gold embroidered saree"></div>
+        <div class="hero__model hero__model--geeta"><img fetchpriority="low" decoding="async" src="assets/geeta-hero-heritage.webp" alt="Geeta wearing a maroon silk heritage saree"></div>
+      </div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__vertical-note">EST. WITH LOVE &nbsp;✦&nbsp; FOR THE MODERN WOMAN</div>
+      <div class="hero__content">
+        <div class="eyebrow hero__eyebrow"><span class="eyebrow__line"></span> THE SIGNATURE COLLECTION <span class="eyebrow__diamond">✧</span></div>
+        <h1>Every drape,<br><em>a story.</em></h1>
+        <p class="hero__lead">Where timeless Indian traditions meet the art of modern femininity. Discover pieces made to be remembered.</p>
+        <div class="hero__buttons"><a class="button button--gold magnetic" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a><a class="text-link" href="#story">Discover our story <span>↗</span></a></div>
+        <div class="hero__index"><span id="heroCurrent">01</span><div class="hero__progress"><span id="heroProgress"></span></div><span>03</span><button id="heroPrev" class="hero__slide-btn" aria-label="Previous hero image">←</button><button id="heroNext" class="hero__slide-btn" aria-label="Next hero image">→</button></div>
+      </div>
+      <div class="hero__seal" aria-hidden="true"><div class="hero__seal-ring">G E E T A A R A &nbsp; · &nbsp; G E E T A A R A &nbsp; ·</div><strong>G<span>✧</span>T</strong></div>
+      <a class="hero__scroll" href="#collections">SCROLL TO DISCOVER <span>↓</span></a>
+      <div class="hero__bottom-label">THE HERITAGE EDIT <span>—</span> VOL. 01</div>
+    </section>
+
+    <div class="ticker" aria-label="Brand highlights"><div class="ticker__track"> <span>THE ART OF DRAPING</span><span class="ticker__flower">✳</span><span>TIMELESS, NOT TRENDLESS</span><span class="ticker__flower">✳</span><span>MADE FOR YOUR MOMENTS</span><span class="ticker__flower">✳</span><span>THE ART OF DRAPING</span><span class="ticker__flower">✳</span><span>TIMELESS, NOT TRENDLESS</span><span class="ticker__flower">✳</span><span>MADE FOR YOUR MOMENTS</span><span class="ticker__flower">✳</span></div></div>
+
+    <section class="collections section" id="collections">
+      <div class="section-top reveal"><span class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span> CURATED WITH LOVE</span><span class="section-top__number">01 / THE COLLECTIONS</span></div>
+      <div class="section-heading reveal"><h2>Find your <em>forever</em> look.</h2><p>From an everyday kind of beautiful to the moments you'll never forget — there's a little magic in every piece.</p></div>
+      <div class="collection-grid">
+        <a class="collection-card collection-card--tall reveal" href="#shop" data-filter-link="saree"><img srcset="assets/card-collection-lavender.webp.webp 540w, assets/collection-lavender.webp 1050w" sizes="(max-width: 550px) 92vw, 35vw" src="assets/collection-lavender.webp" loading="lazy" alt="Geeta wearing a lavender floral embroidered saree"><div class="collection-card__shade"></div><div class="collection-card__head"><span>01 / HERITAGE IN EVERY FOLD</span><span class="collection-card__arrow">↗</span></div><div class="collection-card__foot"><p>Grace that never goes out of style</p><h3>The Saree <em>Edit</em></h3><span>EXPLORE SAREES &nbsp; ⟶</span></div></a>
+        <a class="collection-card collection-card--mid reveal" href="#shop" data-filter-link="suit"><img srcset="assets/card-salwar-collection.webp.webp 540w, assets/salwar-collection.webp 1050w" sizes="(max-width: 550px) 92vw, 35vw" src="assets/salwar-collection.webp" loading="lazy" alt="Geeta in a wine embroidered suit with a matching dupatta"><div class="collection-card__shade"></div><div class="collection-card__head"><span>02 / EVERYDAY ELEGANCE</span><span class="collection-card__arrow">↗</span></div><div class="collection-card__foot"><p>Comfort, with a little extra charm</p><h3>Salwar & <em>Chudidar</em></h3><span>EXPLORE SUITS &nbsp; ⟶</span></div></a>
+        <a class="collection-card collection-card--short reveal" href="#shop" data-filter-link="festive"><img srcset="assets/card-collection-red.webp.webp 540w, assets/collection-red.webp 1050w" sizes="(max-width: 550px) 92vw, 35vw" src="assets/collection-red.webp" loading="lazy" alt="Geeta wearing a red festive embroidered saree"><div class="collection-card__shade"></div><div class="collection-card__head"><span>03 / MOMENTS TO SHINE</span><span class="collection-card__arrow">↗</span></div><div class="collection-card__foot"><p>For the celebrations you cherish</p><h3>The Festive <em>Edit</em></h3><span>EXPLORE THE EDIT &nbsp; ⟶</span></div></a>
+      </div>
+    </section>
+
+    <section class="quote-band" aria-label="Our design philosophy"><span>✦</span><p>Not just an outfit. <em>A feeling you carry.</em></p><span>✦</span></section>
+
+    <section class="shop section" id="shop">
+      <div class="section-top reveal"><span class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span> THE GEETAARA WARDROBE</span><span class="section-top__number">02 / DISCOVER THE EDIT</span></div>
+      <div class="shop__title-row reveal"><div><h2>Pieces to <em>fall for.</em></h2><p>Consider this your invitation to dress a little differently.</p></div><span class="shop__annotation">A LITTLE SOMETHING FOR<br>EVERY KIND OF BEAUTIFUL ✳</span></div>
+      <div class="shop__toolbar"><div class="filters" role="group" aria-label="Filter products"><button class="filter active" data-filter="all">All pieces <span id="allCount">19</span></button><button class="filter" data-filter="stock">Available stock</button><button class="filter" data-filter="saree">Sarees</button><button class="filter" data-filter="suit">Salwar & Chudidar</button><button class="filter" data-filter="khadi">Khadi Cotton</button><button class="filter" data-filter="festive">Festive</button><button class="filter" data-filter="favorites" id="favoriteFilter">♥ Saved</button></div><label class="sort-label">SORT BY <select id="sortSelect" aria-label="Sort products"><option value="featured">Featured</option><option value="price-low">Price: Low to High</option><option value="price-high">Price: High to Low</option><option value="name">Name A–Z</option></select></label></div>
+      <div id="stockNotes" hidden><h3>Available <em>stock</em></h3></div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div id="moreShades" hidden>
+        <a href="https://wa.me/918296088056?text=Please%20confirm%20the%20maroon%20floral%20border%20saree%20price%20and%20availability." target="_blank" rel="noopener noreferrer"><span><strong>Maroon floral border</strong>Ask about availability ↗</span></a>
+      </div>
+      <div class="shop__foot"><span>THE NEXT LOOK IS YOURS</span><button class="button button--outline" id="viewAllButton">Explore all pieces <span>↗</span></button><span>CURATED WITH HEART ✦</span></div>
+    </section>
+
+    <section class="editorial" id="story">
+      <div class="editorial__picture"><img srcset="assets/card-geeta-founder-editorial.webp.webp 540w, assets/geeta-founder-editorial.webp 1050w" sizes="(max-width: 550px) 92vw, 35vw" src="assets/geeta-founder-editorial.webp" loading="lazy" alt="Geeta, founder of GEETAARA, wearing an ivory embroidered saree"><div class="editorial__image-ornament">G<span>✦</span>T</div><div class="editorial__photo-caption">THE ART OF BEING YOU — 001</div></div>
+      <div class="editorial__copy"><span class="eyebrow"><span class="eyebrow__line"></span> THE STORY WE WEAR</span><h2>Rooted in<br>tradition.<br><em>Made for you.</em></h2><p>Some things never go out of style: the confidence of a beautiful drape, the joy of dressing up, and the stories stitched into the clothes we love.</p><p>For our founder, Geeta, the dream behind GEETAARA is simple: celebrate every woman through thoughtful Indian fashion — beautifully, boldly, and unapologetically.</p><a href="#collections" class="text-link text-link--light">Step into our world <span>↗</span></a><div class="editorial__signature">Geeta <span>✧</span><small>FOUNDER · GEETAARA</small></div></div>
+    </section>
+
+    <section class="lookbook section" id="lookbook"><div class="section-top reveal"><span class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span> A LITTLE INSPIRATION</span><span class="section-top__number">03 / THE LOOKBOOK</span></div><div class="lookbook__heading reveal"><h2>The art of <em>showing up.</em></h2><p>Move your pointer across the looks to see them come alive.</p></div><div class="lookbook__row"><div class="lookbook-card tilt-card"><img srcset="assets/card-cinema-inspired-look.webp.webp 540w, assets/cinema-inspired-look.webp 1050w" sizes="(max-width: 550px) 92vw, 35vw" src="assets/cinema-inspired-look.webp" loading="lazy" alt="Emerald velvet and gold embroidered outfit, cinematic style inspiration"><div class="lookbook-card__label">01 <span>SCREEN-INSPIRED ELEGANCE</span></div></div><div class="lookbook-card tilt-card"><img srcset="assets/card-geeta-hero-rose.webp.webp 540w, assets/geeta-hero-rose.webp 1050w" sizes="(max-width: 550px) 92vw, 35vw" fetchpriority="low" decoding="async" src="assets/geeta-hero-rose.webp" loading="lazy" alt="Geeta in her signature rose embroidered saree"><div class="lookbook-card__label">02 <span>GEETA’S SIGNATURE GRACE</span></div></div><div class="lookbook-card tilt-card"><img srcset="assets/card-geeta-hero-wine.webp.webp 540w, assets/geeta-hero-wine.webp 1050w" sizes="(max-width: 550px) 92vw, 35vw" fetchpriority="low" decoding="async" src="assets/geeta-hero-wine.webp" loading="lazy" alt="Geeta wearing a green and red embroidered saree"><div class="lookbook-card__label">03 <span>THE TIMELESS ONE</span></div></div></div></section>
+
+    <section class="manifesto"><div class="manifesto__shimmer" aria-hidden="true"></div><span class="eyebrow">DRESS LIKE YOU MEAN IT</span><h2>Life is too short<br>for <em>ordinary.</em></h2><a href="#shop" class="button button--gold">Find your next favourite <span>↗</span></a><span class="manifesto__flower" aria-hidden="true">✳</span></section>
+
+    <section id="reviews" class="section community"><span class="eyebrow eyebrow--dark">FROM OUR CUSTOMERS</span>
+<h2>Customer <em>Reviews</em></h2><div id="quotes"></div>
+<p>How did your piece fit? Tell us about the fabric, the drape or the occasion you wore it for.</p>
+<a class="button button--outline" target="_blank" rel="noopener noreferrer" href="https://wa.me/918296088056?text=Hello%20GEETAARA%2C%20I%20would%20like%20to%20review%20my%20purchase.%0AProduct%20code%3A%20%0ARating%20out%20of%205%3A%20%0AMy%20review%3A%20%0APermission%20to%20publish%20on%20the%20website%20%28yes%2Fno%29%3A%20">Share a review on WhatsApp ↗</a></section>
+<section id="instagram" class="section community"><span class="eyebrow eyebrow--dark">THE GEETAARA EDIT</span>
+<h2>Instagram <em>Gallery</em></h2><div id="gallery"></div><a hidden id="profile" target="_blank" rel="noopener noreferrer">Follow GEETAARA on Instagram ↗</a></section>
+    <section class="newsletter"><div><span class="eyebrow eyebrow--dark">A LOVE LETTER, OCCASIONALLY</span><h2>Good things look better <em>in your inbox.</em></h2><p>New edits, styling inspiration and a little bit of lovely.</p></div><form id="newsletterForm" class="newsletter__form"><label for="newsletterEmail">YOUR EMAIL ADDRESS</label><div class="newsletter__input"><input type="email" id="newsletterEmail" name="email" autocomplete="email" placeholder="you@example.com" required><button type="submit" aria-label="Submit email">↗</button></div><small>Demo form — no emails are collected until a mailing service is connected.</small></form></section>
+  </main>
+  <footer class="footer"><div class="footer__top"><div><a class="footer__brand" href="#home"><div class="wordmark"><img src="assets/wordmark.png" alt="GEETAARA"></div></a><p>Every drape, a story.<br>Every woman, her own kind of beautiful.</p></div><div><span>EXPLORE</span><a href="#shop" data-filter-link="stock">Available stock</a><a href="#collections">Collections</a><a href="#shop" data-filter-link="saree">Sarees</a><a href="#shop" data-filter-link="suit">Salwar & Chudidar</a><a href="#shop" data-filter-link="khadi">Khadi Cotton</a><a href="#lookbook">Lookbook</a></div><div><span>DISCOVER</span><a href="#story">Our Story</a><a href="#reviews">Customer Reviews</a><a href="#instagram">Instagram Gallery</a><a href="#newsletterForm">The Newsletter</a><a href="#home">Back to Top</a></div><div class="footer__contact"><span>REACH US</span><p>Free shipping pan India<br>International shipping coming soon</p><p>Geeta · Founder<br><a href="tel:+918296088056">+91 82960 88056</a></p><a href="https://wa.me/918296088056?text=Hello%20GEETAARA%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ↗</a><a href="mailto:Ekalavy002@gmail.com">Email the boutique</a></div></div><nav class="policies" aria-label="Store policies"><a href="shipping.html">Shipping</a><a href="returns.html">Return &amp; Exchange</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms &amp; Conditions</a></nav><div class="footer__bottom"><span>© <span id="year">2026</span> GEETAARA. ALL RIGHTS RESERVED.</span><span>CRAFTED WITH AN EYE FOR BEAUTY ✳</span><span class="footer__demo">Our GEETAARA team will confirm your order.</span></div></footer>
+  <div id="overlay" class="overlay" hidden></div>
+  <aside inert id="cartDrawer" class="drawer" role="dialog" aria-modal="true" aria-label="Shopping bag" aria-hidden="true"><div class="drawer__header"><div><span class="eyebrow eyebrow--dark">STEP 1 OF 3 · YOUR BAG</span><h3>Shopping <em>bag.</em></h3></div><button class="close-btn" data-close aria-label="Close shopping bag">×</button></div><div class="drawer__body" id="cartItems"></div><div class="drawer__footer"><div class="drawer__subtotal"><span>SUBTOTAL</span><strong id="cartSubtotal">₹0</strong></div><p class="shipping-inline">✧ Free shipping pan India. An order request does not collect payment.</p><button id="checkoutButton" class="button button--wine">Continue to order details <span>↗</span></button><button class="continue-link" data-close>CONTINUE EXPLORING</button></div></aside>
+  <aside inert id="checkoutDrawer" class="drawer checkout-drawer" role="dialog" aria-modal="true" aria-label="Order request" aria-hidden="true">
+    <div class="drawer__header"><div><span class="eyebrow eyebrow--dark"><span id="orderStep">STEP 2 OF 3 · DELIVERY</span></span><h3>Order <em>details.</em></h3></div><button class="close-btn" data-close aria-label="Close order form">×</button></div>
+    <form id="orderForm" target="_blank" rel="noopener noreferrer" class="order-form" action="https://formsubmit.co/Ekalavy002@gmail.com" method="POST" autocomplete="on">
+      <input type="hidden" name="_subject" value="GEETAARA — New Order Request">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="true">
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="form-honeypot" aria-hidden="true">
+      <input type="hidden" name="Order reference" id="orderReference">
+      <input type="hidden" name="Ordered items" id="orderItemDetails">
+      <input type="hidden" name="Estimated subtotal (INR)" id="orderTotal">
+      <input type="hidden" name="Shipping" value="Free shipping pan India">
+      <p class="order-form__intro">Free shipping across India. Our GEETAARA team will confirm your order.</p>
+      <div id="checkoutItems" class="order-summary" aria-live="polite"></div>
+      <div id="deliveryFields"><div class="order-form__fields">
+        <label for="customerName">Full name <span>*</span></label><input id="customerName" name="Customer name" type="text" autocomplete="name" minlength="2" maxlength="100" required placeholder="Your full name">
+        <label for="customerEmail">Email address (optional)</label><input id="customerEmail" name="email" type="email" autocomplete="email" maxlength="160" placeholder="you@example.com">
+        <label for="customerPhone">Phone / WhatsApp number <span>*</span></label><input id="customerPhone" name="Phone / WhatsApp" type="tel" autocomplete="tel" inputmode="tel"  minlength="10" maxlength="20" required placeholder="10-digit Indian mobile number">
+        <label for="customerAddress">Full shipping address <span>*</span></label><textarea id="customerAddress" name="Shipping address" autocomplete="street-address" maxlength="500" rows="3" required placeholder="Flat, building, street and area"></textarea>
+        <div class="order-form__split"><div><label for="customerCity">City <span>*</span></label><input id="customerCity" name="City" type="text" autocomplete="address-level2" maxlength="100" required placeholder="City"></div><div><label for="customerState">State <span>*</span></label><input id="customerState" name="State" type="text" autocomplete="address-level1" maxlength="100" required placeholder="State"></div></div>
+        <label for="customerPincode">PIN code <span>*</span></label><input id="customerPincode" name="PIN code" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[1-9][0-9]{5}" maxlength="6" required placeholder="6-digit Indian PIN code">
+        <label for="shippingSpeed">Preferred delivery <span>*</span></label>
+        <select required name="Requested delivery" id="shippingSpeed"><option value="">Choose delivery speed</option><option>Express — same day</option><option>Next day — 1 day</option><option>Standard — 2 days</option></select>
+        <small>Depends on your PIN code and order time. Our GEETAARA team will confirm your order.</small>
+        <label for="customerNote">Notes (optional)</label><textarea id="customerNote" name="Customer notes" rows="2" maxlength="500" placeholder="Colour preferences, questions, delivery instructions…"></textarea>
+      </div>
+      <label class="order-form__consent"><input type="checkbox" required id="orderConsent"><span>I agree to share my contact, delivery and order details with GEETAARA for order tracking and via my chosen order channel. <a href="privacy.html" target="_blank" rel="noopener">Privacy policy</a></span></label>
+      <button type="submit" class="button button--wine" id="reviewOrder">Review order <span>→</span></button>
+      <button type="button" class="continue-link" id="backBag">Back to bag</button>
+      </div>
+      <div id="reviewPanel" hidden>
+        <div id="displayRef" class="reference"></div><h4>Delivery details</h4><p id="deliveryText"></p>
+        <button type="button" id="editDelivery" class="subaction">Edit delivery details</button>
+        <p class="order-form__notice">Our GEETAARA team will confirm your order. No money is collected here.</p>
+        <button type="button" class="button button--wine" hidden id="autoOrder">Submit order request <span>→</span></button>
+        <p role="status" id="orderStatus"></p>
+        <div id="manualOrder">
+        <button type="button" class="button button--wine" id="sendWA">Open WhatsApp <span>↗</span></button>
+        <p class="order-form__notice">Your order, phone number and address will open in a WhatsApp draft for GEETAARA at +91 82960 88056. Tap Send to submit. The link may remain in browser history.</p>
+        <div id="paymentInfo"><strong>Payment after confirmation</strong><p>Please wait for stock and final price confirmation before paying. Quote your order ID when you contact us.</p></div>
+        <button type="button" id="newRequest" class="subaction" hidden>Clear bag &amp; start a new order</button>
+        <button type="button" id="copyOrder" class="subaction">Copy full order</button>
+        <button type="button" id="submitOrder" class="subaction">Send by email instead ↗</button>
+        <p class="order-form__note">Email requests go through FormSubmit. Please use one channel per order.</p>
+        </div>
+        <button type="button" class="continue-link" hidden id="finishOrder">Return to shop</button>
+      </div>
+    </form>
+  </aside>
+  <div id="searchModal" class="search-modal" role="dialog" aria-modal="true" aria-label="Search products" aria-hidden="true"><div class="search-modal__top"><span>FIND SOMETHING LOVELY</span><button class="close-btn" data-close aria-label="Close search">×</button></div><label for="searchInput">What are you looking for?</label><div class="search-modal__input"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="searchInput" placeholder="Try ‘saree’, ‘pink’ or ‘silk’" type="search"></div><div class="search-modal__hint">SUGGESTED: <button data-search="saree">Sarees</button><button data-search="salwar">Salwar suits</button><button data-search="festive">Festive</button></div></div>
+  <div id="quickView" class="quickview" role="dialog" aria-modal="true" aria-label="Product details" aria-hidden="true"><button class="quickview__close close-btn" data-close aria-label="Close product details">×</button><div class="quickview__image"><img id="quickImage" alt=""></div><div class="quickview__info"><span id="quickCategory" class="eyebrow eyebrow--dark"></span><h3 id="quickName"></h3><strong id="quickPrice"></strong><p id="quickDescription"></p><dl id="specs"></dl><div id="shadeList" role="group" aria-label="Choose colour"></div><label>SELECT A SIZE</label><div id="quickSizes" class="size-pills"></div><button id="quickAdd" class="button button--wine">Add to bag <span>↗</span></button><small><a id="askGeeta" target="_blank" rel="noopener noreferrer">Ask GEETAARA on WhatsApp ↗</a></small></div></div>
+  <div class="toast" role="status" id="toast" aria-live="polite"></div>
+  <script src="catalog.js" defer></script>
+  <script src="orders.js" defer></script>
+  <script src="community.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
